@@ -1,0 +1,192 @@
+v<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stellar-X | Menjelajah Cakrawala</title>
+    <style>
+        /* CSS Reset & Variabel */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --space-black: #0b0d17;
+            --star-white: #ffffff;
+            --nebula-purple: #4b0082;
+            --gold-accent: #d4af37;
+        }
+
+        body {
+            background-color: var(--space-black);
+            color: var(--star-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Latar Belakang Bintang Ringan */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at center, #1b2735 0%, #090a0f 100%);
+            z-index: -2;
+        }
+
+        /* Header & Navigasi */
+        header {
+            padding: 2rem 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(11, 13, 23, 0.8);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: var(--gold-accent);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 2rem;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--gold-accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 10%;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            background: linear-gradient(to right, #fff, var(--gold-accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            max-width: 600px;
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            color: #ccc;
+        }
+
+        .btn {
+            padding: 1rem 2.5rem;
+            border: 1px solid var(--gold-accent);
+            color: var(--gold-accent);
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: all 0.4s;
+        }
+
+        .btn:hover {
+            background: var(--gold-accent);
+            color: var(--space-black);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+        }
+
+        /* Features Section */
+        .features {
+            padding: 100px 10%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2rem;
+            border-radius: 10px;
+            border-bottom: 3px solid transparent;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: var(--gold-accent);
+        }
+
+        .card h3 {
+            margin-bottom: 1rem;
+            color: var(--gold-accent);
+        }
+
+        /* Footer */
+        footer {
+            padding: 3rem 10%;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.8rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">STELLAR-X</div>
+        <nav>
+            <a href="#">Beranda</a>
+            <a href="#">Galaksi</a>
+            <a href="#">Observasi</a>
+            <a href="#">Tentang</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Jelajahi Alam Semesta</h1>
+        <p>Menyingkap misteri di balik kegelapan ruang angkasa, dari debu bintang hingga lubang hitam terdalam.</p>
+        <a href="#" class="btn">Mulai Penjelajahan</a>
+    </section>
+
+    <section class="features">
+        <div class="card">
+            <h3>Observasi Real-time</h3>
+            <p>Pantau posisi planet dan rasi bintang secara langsung melalui sistem integrasi teleskop kami.</p>
+        </div>
+        <div class="card">
+            <h3>Arsip Nebula</h3>
+            <p>Kumpulan foto resolusi tinggi dari berbagai nebula di galaksi Bimasakti dan sekitarnya.</p>
+        </div>
+        <div class="card">
+            <h3>Edukasi Kosmik</h3>
+            <p>Pelajari fisika astrofisika dengan modul yang mudah dipahami oleh pemula maupun ahli.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Stellar-X Astronomy Lab. Dibuat dengan debu bintang dan kode.</p>
+    </footer>
+
+</body>
+</html>
